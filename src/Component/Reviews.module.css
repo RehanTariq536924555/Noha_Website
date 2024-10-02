@@ -1,0 +1,102 @@
+/* Container for reviews section */
+.reviewsSection {
+  background-color: #152f4d; /* Dark blue background color */
+  padding: 4rem 2rem; /* Adjust padding for better spacing */
+  border-radius: 8px; /* Rounded corners for the section */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+  text-align: center; /* Center text */
+}
+
+/* Divider styles */
+.dividerTop,
+.dividerBottom {
+  margin: 2rem 0; /* Increased margin for better spacing */
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.dividerLine {
+  flex-grow: 1;
+  border: none;
+  border-top: 2px solid #fff; /* White divider line */
+}
+
+.dividerIcon {
+  font-size: 2.5rem; /* Increased icon size */
+  color: #fff; /* White color for the icon */
+  margin: 0 1rem;
+}
+
+/* Text styles */
+.textCenter {
+  text-align: center;
+  margin-bottom: 3rem; /* Increased margin for better spacing */
+}
+
+.textCenter h3 {
+  color: #fff; /* White color for the heading */
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.textCenter h2 {
+  color: #fff; /* White color for the subheading */
+  font-size: 2.5rem;
+  font-weight: 700; /* Bold text */
+}
+
+/* Testimonial styles */
+.testimonialsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.testimonial {
+  border: none; /* Removed border for a cleaner look */
+  padding: 1.5rem; /* Increased padding for better spacing */
+  text-align: center;
+  background-color: #fff; /* White background for testimonials */
+  border-radius: 8px; /* Rounded corners */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+  transition: transform 0.3s ease-in-out; /* Smooth transition for hover effect */
+  height: 420px; /* Increased height for cards */
+  width: 350px; /* Decreased width for cards */
+  margin: 0 auto; /* Centering cards */
+  margin-bottom: 1.5rem; /* Space between rows */
+}
+
+.testimonial:hover {
+  transform: translateY(-10px); /* Move card up by 10px on hover */
+}
+
+.testimonialPortrait {
+  background-size: cover;
+  background-position: center;
+  border-radius: 50%;
+  width: 80px; /* Adjust width */
+  height: 80px; /* Adjust height */
+  margin: 0 auto;
+  border: 3px solid #007bff; /* Blue border around the portrait */
+}
+
+.testimonialDescription {
+  margin-top: 1rem;
+  color: #333; /* Darker text color for readability */
+}
+
+.testimonialAuthor {
+  display: block;
+  font-weight: bold;
+  color: #007bff; /* Blue color for the author name */
+  margin-top: 0.5rem;
+}
+
+.testimonialMeta {
+  color: #6c757d;
+  font-style: italic; /* Italicized meta info */
+}

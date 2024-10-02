@@ -1,0 +1,45 @@
+.footer {
+  background-color: #f8f9fa;
+  padding: 3rem 0;
+  color: #000; /* Set text color to black */
+}
+
+.footer h5 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.footer hr {
+  border-top: 1px solid #dee2e6;
+}
+
+.footer p {
+  margin-bottom: 0.5rem;
+}
+
+.footer a {
+  color: #000; /* Ensure links are black */
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.footer .list-inline-item {
+  margin-right: 0.5rem;
+}
+
+.footer .btn-outline-primary {
+  border-color: #007bff;
+  color: #007bff;
+}
+
+.footer .btn-outline-primary:hover {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.footer .btn-outline-primary svg {
+  margin-right: 0.5rem;
+}

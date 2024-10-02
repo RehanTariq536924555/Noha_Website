@@ -1,0 +1,59 @@
+.navbar {
+  background-color: #f8f9fa; /* Light background color */
+  height: 100px; /* Height of the navbar */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar .navbar-brand {
+  display: flex;
+  align-items: center;
+}
+
+.navbar .logo {
+  height: 50px; /* Height of the logo */
+  margin-left: 250px;
+  margin-right: 150px; /* Margin between logo and nav items */
+}
+
+.navbar .nav-link {
+  color: #000; /* Default link color */
+  transition: color 0.3s ease, border-bottom 0.3s ease; /* Smooth transition for color and border */
+  padding-bottom: 5px; /* Space for the bottom border */
+  border-bottom: 2px solid transparent; /* Default border color (hidden) */
+}
+
+.navbar .nav-link:hover {
+  color: #007bff; /* Color on hover */
+  border-bottom: 2px solid black; /* Border color on hover */
+}
+
+.navbar .navbar-toggler {
+  border: none; /* Remove border from the toggler button */
+}
+
+.navbar .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%280, 0, 0, 0.5%29' stroke-width='2' linecap='round' linejoin='round' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+  /* Custom icon for the toggler */
+}
+
+.navbar .navbar-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Center the nav items */
+  width: 100%; /* Ensure the nav items take full width */
+}
+
+.navbar .navbar-nav .nav-item {
+  margin-left: 20px; /* Space between nav items */
+}
+
+.navbar .navbar-nav .nav-item:hover .nav-link {
+  border-bottom: 2px solid black; /* Border color on hover */
+}
+
+.navbar .navbar-nav .nav-item:hover {
+  background-color: #e9ecef; /* Optional: background color on hover */
+  border-radius: 4px; /* Optional: rounded corners on hover */
+}

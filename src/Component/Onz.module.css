@@ -1,0 +1,115 @@
+/* Onz.module.css */
+
+/* Container for the entire section */
+.section {
+  padding: 2rem;
+  background-color: #f9f9f9;
+}
+
+/* Styling for rows */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Column for text and image modules */
+.column {
+  width: 100%;
+}
+
+/* Styling for text modules */
+.textModule {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.textModule h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #333; /* Add color for better readability */
+}
+
+.textModule p {
+  font-size: 1.25rem;
+  color: #555;
+}
+
+/* Styling for the divider */
+.divider {
+  margin: 1rem 0;
+  text-align: center;
+}
+
+.dividerContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dividerLeft, .dividerRight {
+  flex: 1;
+}
+
+.dividerIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+}
+
+.icon {
+  font-size: 2rem;
+  color: #333; /* Add color for consistency */
+}
+
+/* Styling for blurb modules */
+.blurbColumn {
+  flex: 1;
+  min-width: 300px;
+}
+
+.blurb {
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.blurb:hover {
+  transform: translateY(-10px);
+}
+
+/* Styling for blurb images */
+.blurbImage {
+  font-size: 2rem;
+  margin-right: 1rem;
+}
+
+.blurbImage img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  display: block;
+  border-radius: 15px;
+}
+
+.blurbContent {
+  flex: 1;
+}
+
+.blurbContent h4 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #333; /* Add color for better readability */
+}
+
+.blurbContent p {
+  font-size: 1rem;
+  color: #666;
+}

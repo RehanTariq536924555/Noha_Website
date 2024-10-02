@@ -1,0 +1,19 @@
+/* Foam.module.css */
+.specialIcon {
+  font-size: 1.5rem; /* Adjust size if needed */
+  color: #007bff; /* Example color */
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.image {
+  margin-top: 20px;
+}
+
+.needs-validation .form-control:invalid {
+  border-color: #dc3545; /* Bootstrap's danger color */
+}
